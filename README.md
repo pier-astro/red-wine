@@ -32,7 +32,7 @@ The Python models can be used in any Python workflow, including custom fitting o
 For Python 3.10 or newer, install in an environment of your choice:
 
 ```bash
-git clone https://github.com/pier-astro/wine.git red-wine
+git clone https://github.com/pier-astro/red-wine.git red-wine
 cd red-wine
 python -m pip install -e '.[fits]'
 ```
@@ -119,6 +119,6 @@ The [XSPEC guide](docs/xspec.md) also covers the models, tests, and `./clean.sh`
 The physical model and its domain of validity will be documented in greater depth alongside the associated publication.
 <!-- The original WINE model is described in [Luminari et al. (2024)](https://arxiv.org/abs/2410.13933). -->
 
-If RED-WINE supports a publication, please acknowledge the project. Citation guidance will be added with the accompanying paper; questions and feedback are welcome through the [project repository](https://github.com/pier-astro/wine).
+If RED-WINE supports a publication, please acknowledge the project. Citation guidance will be added with the accompanying paper; questions and feedback are welcome through the [project repository](https://github.com/pier-astro/red-wine).
 
 RED-WINE is distributed under [GPL-3.0-or-later](LICENSE).
